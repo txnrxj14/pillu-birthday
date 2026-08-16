@@ -43,7 +43,7 @@
       size: 'feature',
     },
     {
-      image: 'assets/images/us1.jpg',
+      image: 'assets/images/gf20.jpg',
       title: 'That smile',
       caption: 'The one I fell for, over and over again.',
       date: '',
